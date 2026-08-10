@@ -8,7 +8,7 @@ st.title("🎧 Audio File Player")
 AUDIO_FOLDER = "audio_files"
 
 # Get list of audio files
-audio_files = [f for f in os.listdir(AUDIO_FOLDER) if f.endswith((".mp3", ".wav", ".ogg"))]
+audio_files = [f for f in os.listdir(AUDIO_FOLDER) if f.endswith((".mp3", ".wav", ".ogg", ".mpeg"))]
 
 # Dropdown to select audio file
 selected_file = st.selectbox("Select an audio file to play:", audio_files)
